@@ -959,6 +959,16 @@ section{padding:64px 0}
   .pagehero{padding:24px 0 32px}
 }
 </style>
+<style>
+.dd{position:relative}
+.ddm{position:absolute;top:100%;left:-14px;min-width:240px;background:#FDFCFA;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-md);padding:8px;display:none;flex-direction:column;gap:2px;z-index:120}
+.dd:hover .ddm,.dd:focus-within .ddm{display:flex}
+.ddm a{padding:9px 12px;border-radius:10px;font-size:14px;color:var(--sage-deep);white-space:nowrap}
+.ddm a:hover{background:var(--beige)}
+.mobile-drawer .dd{display:block}
+.mobile-drawer .ddm{position:static;display:flex;box-shadow:none;border:0;padding:0 0 4px 14px;min-width:0;background:none;gap:0}
+.mobile-drawer .ddm a{font-size:14px;color:var(--muted);padding:9px 12px}
+</style>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -967,13 +977,13 @@ section{padding:64px 0}
 
   <div class="wrap nav">
     <a class="brand" href="index.html"><span class="mark" style="background:none" aria-hidden="true"><svg width="100%" height="100%" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="18" fill="#4B6151"/><path d="M10 31 32 12l22 19M16 28v23h32V28" fill="none" stroke="#FDFCFA" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 27c8 5 10 13 0 21-10-8-8-16 0-21z" fill="#B8C9BD"/><path d="M32 33v18M32 41l-4-3M32 38l4-3" fill="none" stroke="#4B6151" stroke-width="1.8" stroke-linecap="round"/></svg></span><span>CUIDADO NO LAR<small>Home care · Enfermagem domiciliar</small></span></a>
-    <nav class="links" aria-label="Navegação principal"><a href="index.html#servicos">Serviços</a><a href="index.html#sobre">Sobre mim</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
+    <nav class="links" aria-label="Navegação principal"><div class="dd"><a href="index.html#servicos">Serviços</a><div class="ddm"><a href="curativos.html">Curativos e feridas</a><a href="cuidados-paliativos.html">Cuidados paliativos</a><a href="hipodermoclise.html">Hipodermóclise</a><a href="sondagem-vesical.html">Sondagem vesical</a></div></div><a href="index.html#sobre">Sobre mim</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
     <div class="nav-actions">
       <a class="btn primary" href="https://wa.me/5541999275369?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20tenho%20interesse%20em%20contratar%20sondagem%20vesical%20em%20casa." target="_blank" rel="noopener">WhatsApp ↗</a>
       <button class="menu-btn" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileDrawer">☰</button>
     </div>
   </div>
-  <div class="mobile-drawer" id="mobileDrawer"><nav aria-label="Navegação mobile"><a href="index.html#servicos">Serviços</a><a href="index.html#sobre">Sobre mim</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav></div>
+  <div class="mobile-drawer" id="mobileDrawer"><nav aria-label="Navegação mobile"><div class="dd"><a href="index.html#servicos">Serviços</a><div class="ddm"><a href="curativos.html">Curativos e feridas</a><a href="cuidados-paliativos.html">Cuidados paliativos</a><a href="hipodermoclise.html">Hipodermóclise</a><a href="sondagem-vesical.html">Sondagem vesical</a></div></div><a href="index.html#sobre">Sobre mim</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav></div>
 </header>
 <main id="conteudo">
 <section class="hero pagehero"><div class="wrap narrow"><div class="crumb"><a href="index.html">Início</a> › Sondagem vesical</div><div class="eyebrow">Curitiba e Região Metropolitana</div><h1>Sondagem vesical em casa, feita por enfermeira</h1><p class="lead">Sondagem de alívio e de demora, com técnica estéril e orientação à família.</p><div class="actions"><a class="btn primary" href="https://wa.me/5541999275369?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20tenho%20interesse%20em%20contratar%20sondagem%20vesical%20em%20casa." target="_blank" rel="noopener">Pedir orçamento pelo WhatsApp ↗</a></div></div></section>
